@@ -1,0 +1,40 @@
+appId: com.cantio.app
+productName: Cantio
+copyright: Copyright © 2026 Cantio
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+mac:
+  category: public.app-category.music
+  icon: build/icon.png
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  darkModeSupport: true
+  extendInfo:
+    NSMicrophoneUsageDescription: Cantio uses your Mac microphone for real-time vocal pitch tracking, range calibration, and local take recording. All audio is processed 100% offline on your Mac.
+    NSAudioCaptureUsageDescription: Cantio uses audio input for real-time vocal pitch tracking and local practice recording.
+  target:
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+    - target: zip
+      arch:
+        - arm64
+        - x64
+dmg:
+  title: Cantio
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications

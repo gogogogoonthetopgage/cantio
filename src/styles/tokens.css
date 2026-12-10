@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Cantio — Warm Acoustic Studio Design Tokens
+   Dark default ([data-theme="dark"]) and Light ([data-theme="light"])
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Studio Canvas & Surfaces */
+  --bg-canvas: #121110;
+  --bg-sidebar: #161412;
+  --bg-surface-1: #1A1816;
+  --bg-surface-2: #23201D;
+  --bg-surface-3: #2C2824;
+  --bg-elevated: #23201D;
+  --bg-inset: #0E0D0C;
+  --bg-overlay: rgba(10, 9, 8, 0.72);
+  --bg-hover: rgba(243, 239, 232, 0.05);
+  --bg-active: rgba(243, 239, 232, 0.09);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(243, 239, 232, 0.07);
+  --border-default: rgba(243, 239, 232, 0.12);
+  --border-strong: rgba(243, 239, 232, 0.2);
+  --border-accent: rgba(212, 148, 58, 0.42);
+  --surface-sheen: inset 0 1px 0 rgba(255, 248, 235, 0.04);
+
+  /* Typography Ink */
+  --text-primary: #F3EFE8;
+  --text-secondary: #A69E92;
+  --text-tertiary: #787066;
+  --text-on-accent: #161310;
+
+  /* Brushed Brass Accent */
+  --accent: #D4943A;
+  --accent-hover: #E0A34D;
+  --accent-active: #BE802B;
+  --accent-subtle: rgba(212, 148, 58, 0.14);
+  --accent-muted: rgba(212, 148, 58, 0.24);
+
+  /* Semantic Pitch Feedback Palette */
+  --pitch-good: #34B37E;
+  --pitch-good-soft: rgba(52, 179, 126, 0.15);
+  --pitch-good-border: rgba(52, 179, 126, 0.34);
+
+  --pitch-close: #E5A53D;
+  --pitch-close-soft: rgba(229, 165, 61, 0.15);
+  --pitch-close-border: rgba(229, 165, 61, 0.34);
+
+  --pitch-off: #E05A4F;
+  --pitch-off-soft: rgba(224, 90, 79, 0.15);
+  --pitch-off-border: rgba(224, 90, 79, 0.36);
+
+  /* Canvas 2D Visualization Tokens (read via getComputedStyle) */
+  --canvas-bg: #100F0E;
+  --canvas-lane-in-key: rgba(212, 148, 58, 0.055);
+  --canvas-lane-out-key: rgba(243, 239, 232, 0.012);
+  --canvas-lane-tonic: rgba(212, 148, 58, 0.12);
+  --canvas-grid-line: rgba(243, 239, 232, 0.06);
+  --canvas-grid-strong: rgba(243, 239, 232, 0.13);
+  --canvas-note-block: rgba(212, 148, 58, 0.26);
+  --canvas-note-block-border: rgba(212, 148, 58, 0.72);
+  --canvas-note-block-active: rgba(212, 148, 58, 0.45);
+  --canvas-playhead: #F3EFE8;
+  --canvas-label: #9C9488;
+  --canvas-label-strong: #E6DFD3;
+  --canvas-ref-contour: rgba(212, 148, 58, 0.55);
+
+  /* Piano Keyboard Tokens */
+  --key-white-bg: #EFEAE0;
+  --key-white-hover: #F7F4EC;
+  --key-white-border: #C8C0B2;
+  --key-white-text: #4A433B;
+  --key-black-bg: #1E1B18;
+  --key-black-hover: #2C2824;
+  --key-black-border: #0D0C0B;
+  --key-range-tint: rgba(212, 148, 58, 0.22);
+
+  /* Physical Elevation Shadows (warm neutral, never neon) */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.44);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.62);
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-md: 0.9375rem;    /* 15px */
+  --text-lg: 1.0625rem;    /* 17px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 1.875rem;    /* 30px */
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Border Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 236px;
+  --titlebar-height: 44px;
+  --mixer-height: 68px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Warm Linen Studio Surfaces */
+  --bg-canvas: #F6F3EC;
+  --bg-sidebar: #EFEAE0;
+  --bg-surface-1: #FFFFFF;
+  --bg-surface-2: #EFEAE0;
+  --bg-surface-3: #E6DFD3;
+  --bg-elevated: #FFFFFF;
+  --bg-inset: #FAF8F3;
+  --bg-overlay: rgba(30, 27, 24, 0.42);
+  --bg-hover: rgba(30, 27, 24, 0.045);
+  --bg-active: rgba(30, 27, 24, 0.085);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(30, 27, 24, 0.075);
+  --border-default: rgba(30, 27, 24, 0.13);
+  --border-strong: rgba(30, 27, 24, 0.22);
+  --border-accent: rgba(181, 117, 28, 0.44);
+  --surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  /* Espresso Ink Typography */
+  --text-primary: #1E1B18;
+  --text-secondary: #625A50;
+  --text-tertiary: #8A8176;
+  --text-on-accent: #FFFFFF;
+
+  /* Burnished Amber Accent */
+  --accent: #B5751C;
+  --accent-hover: #9E6414;
+  --accent-active: #89550F;
+  --accent-subtle: rgba(181, 117, 28, 0.11);
+  --accent-muted: rgba(181, 117, 28, 0.2);
+
+  /* Semantic Pitch Feedback Palette (WCAG AA on paper/linen) */
+  --pitch-good: #1F8F60;
+  --pitch-good-soft: rgba(31, 143, 96, 0.12);
+  --pitch-good-border: rgba(31, 143, 96, 0.34);
+
+  --pitch-close: #C47F16;
+  --pitch-close-soft: rgba(196, 127, 22, 0.12);
+  --pitch-close-border: rgba(196, 127, 22, 0.34);
+
+  --pitch-off: #C9453B;
+  --pitch-off-soft: rgba(201, 69, 59, 0.12);
+  --pitch-off-border: rgba(201, 69, 59, 0.34);
+
+  /* Canvas 2D Visualization Tokens */
+  --canvas-bg: #FBF9F5;
+  --canvas-lane-in-key: rgba(181, 117, 28, 0.065);
+  --canvas-lane-out-key: rgba(30, 27, 24, 0.025);
+  --canvas-lane-tonic: rgba(181, 117, 28, 0.13);
+  --canvas-grid-line: rgba(30, 27, 24, 0.075);
+  --canvas-grid-strong: rgba(30, 27, 24, 0.15);
+  --canvas-note-block: rgba(181, 117, 28, 0.22);
+  --canvas-note-block-border: rgba(181, 117, 28, 0.72);
+  --canvas-note-block-active: rgba(181, 117, 28, 0.38);
+  --canvas-playhead: #1E1B18;
+  --canvas-label: #746B60;
+  --canvas-label-strong: #1E1B18;
+  --canvas-ref-contour: rgba(181, 117, 28, 0.55);
+
+  /* Piano Keyboard Tokens */
+  --key-white-bg: #FFFFFF;
+  --key-white-hover: #FAF7F0;
+  --key-white-border: #D5CCC0;
+  --key-white-text: #5A5248;
+  --key-black-bg: #2A2520;
+  --key-black-hover: #3B352E;
+  --key-black-border: #171412;
+  --key-range-tint: rgba(181, 117, 28, 0.16);
+
+  /* Physical Elevation Shadows */
+  --shadow-xs: 0 1px 2px rgba(30, 27, 24, 0.06);
+  --shadow-sm: 0 2px 6px rgba(30, 27, 24, 0.08);
+  --shadow-md: 0 8px 24px rgba(30, 27, 24, 0.11);
+  --shadow-lg: 0 18px 44px rgba(30, 27, 24, 0.18);
+}
